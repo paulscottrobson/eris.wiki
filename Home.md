@@ -10,16 +10,23 @@ BASIC, which is an acronym for Beginners All-purpose Symbolic Instruction Code, 
 Eris BASIC is an amalgomation of the best dialects of BASIC at the time.  It adopts the string handling of Microsoft BASIC with the structured programming of BBC BASIC.  It takes colour commands from the ZX Spectrum.
 ### BASIC Keywords
 
-| Command | Short Description | Function Type |
-|---------|-------------------|---------------|
-| abs()   |                   | Numeric       |
-| alloc() |                   | Address       |
-| asc()   |                   | String        |
-| assert  |                   |               |
-| blit    |                   |               |
-| call    |                   |               |
-| chr$()  |                   | String        |
-| clear   |                   |               |
+| Command | Short Description          | Function Type |
+|---------|----------------------------|---------------|
+| abs()   |                            | Numeric       |
+| alloc() |                            | Address       |
+| asc()   |                            | String        |
+| assert  |                            |               |
+| blit    |                            |               |
+| call    |                            |               |
+| chr$()  |                            | String        |
+| clear   |                            |               |
+| cls     | Clear screen               |               |
+| code    |                            |               |
+| cursor  | Move text cursor           |               |
+| delete  | Delete a file              |               |
+| dim     | Dimension a variable       |               |
+| dir     | Display directory of files |               |
+| draw    | Draw a sprite              |               |
 
 ## Description of BASIC Keywords
 ## Programming Graphics on the Eris
