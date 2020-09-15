@@ -32,7 +32,7 @@ Eris BASIC is an amalgomation of the best dialects of BASIC at the time.  It ado
 | MOD      | Binary modulus operator          | X = X MOD 4                    |
 | FALSE    | Constant 0                       | A = FALSE                      |
 
-## BASIC Keywords
+### BASIC Keywords
 
 | Command | Short Description          | Function Type |
 |---------|----------------------------|---------------|
